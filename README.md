@@ -95,18 +95,19 @@ The project uses a modular Blueprint architecture in which individual gameplay s
 
 ## 8. Known Issues and Unfinished Features
 
-- The bed currently has an issue with its placement preview and placement functionality.
+- The bed currently has an issue with its placement preview and placement functionality, and you can sleep during the day.
 - Performance may decrease in areas containing large amounts of procedurally generated objects.
-- Scalability and Hardware Requirements for Unreal Engine 
+- Scalability and Hardware Requirements for Unreal Engine
+- Cannot Unequip Items
 
 ## 9. Third-Party Assets and Resources
 
 | Asset or Resource | Creator/Source | Link |
 |---|---|---|
 | Tiger Model and Animations | Sketchfab – Blender Artist | (https://sketchfab.com/3d-models/tiger-67bbedd727a047869ef7c7b608445484) |
-| Environment Assets | Unreal Engine Fab Assests |
-| Building Assets | Unreal Engine Fab Assests |
-| Audio Assets | Game Dev |
-| Tutorials | Game Dev |
+| Environment Assets | Unreal Engine Fab Assets | https://www.fab.com/ |
+| Building Assets | Unreal Engine Fab Assets | https://www.fab.com/ |
+| Audio Assets | Game Dev | https://gamedev.tv/courses/unreal-survival/welcome-to-the-course/7200 |
+| Tutorials | Game Dev | https://gamedev.tv/courses/unreal-survival/welcome-to-the-course/7200 |
 
 All third-party assets belong to their respective creators and are used in accordance with their applicable licenses.
