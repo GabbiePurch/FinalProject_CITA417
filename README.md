@@ -31,6 +31,11 @@ Survival Island is a first-person survival game where the player must explore an
 4. Launch the game's executable (.exe).
 5. Select Play from the main menu.
 
+Link to Zip File: https://drive.google.com/file/d/1i9PTsT2Ohlkx-N2-jj8s0Hzjfjjb6Bcp/view?usp=sharing
+
+
+
+
 ## 3. Common Lab 08–10 Foundation
 
 The final project builds upon the common foundation established during Labs 08–10.
@@ -113,4 +118,3 @@ The project uses a modular Blueprint architecture in which individual gameplay s
 
 All third-party assets belong to their respective creators and are used in accordance with their applicable licenses.
 
-Link to Zip File: https://drive.google.com/file/d/1i9PTsT2Ohlkx-N2-jj8s0Hzjfjjb6Bcp/view?usp=sharing
