@@ -112,3 +112,5 @@ The project uses a modular Blueprint architecture in which individual gameplay s
 | Tutorials | Game Dev | https://gamedev.tv/courses/unreal-survival/welcome-to-the-course/7200 |
 
 All third-party assets belong to their respective creators and are used in accordance with their applicable licenses.
+
+Link to Zip File: https://drive.google.com/file/d/1i9PTsT2Ohlkx-N2-jj8s0Hzjfjjb6Bcp/view?usp=sharing
