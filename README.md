@@ -71,7 +71,8 @@ A main menu was developed using Unreal Motion Graphics (UMG). Players can start 
 
 ## 5. Final System Architecture
 
-[Insert final architecture diagram here.]
+<img width="508" height="493" alt="Screenshot 2026-12-08 105217" src="https://github.com/user-attachments/assets/922efcfe-1a86-4417-a628-ca4b1443bbf7" />
+
 
 The project uses a modular Blueprint architecture in which individual gameplay systems communicate through Blueprint functions, components, interfaces, and events. This allows systems to remain organized and reduces the need to place all gameplay functionality inside the player character Blueprint.
 
