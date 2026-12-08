@@ -99,6 +99,7 @@ The project uses a modular Blueprint architecture in which individual gameplay s
 - Performance may decrease in areas containing large amounts of procedurally generated objects.
 - Scalability and Hardware Requirements for Unreal Engine
 - Cannot Unequip Items
+- Healing with eating, drinking, and overtime does not work right now
 
 ## 9. Third-Party Assets and Resources
 
